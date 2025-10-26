@@ -24,7 +24,7 @@ r2d2 = "0.8"
 r2d2_sqlite = { version = "0.31", features = ["bundled-sqlcipher"] }
 openssl = "0.10"
 argon2 = "0.5"
-jsonwebtoken = "9"
+jsonwebtoken = "10"
 openidconnect = "4.0"
 anyhow = "1.0"
 num_enum = "0.7"
